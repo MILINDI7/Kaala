@@ -2,9 +2,9 @@ import { motion } from 'framer-motion';
 
 export default function Craftsmanship() {
   const images = [
-    "/images/contemporary-wear.png",
-    "/images/cultural-collections.png",
-    "/images/custom-creations.png",
+    "/images/Contemporary-Wear.png",
+    "/images/Cultural-Collections.png",
+    "/images/Custom-Creations.png",
     "/images/over-all.png"
   ];
 

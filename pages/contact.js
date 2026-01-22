@@ -161,9 +161,14 @@ export default function Contact() {
               <h3 className="font-serif text-2xl font-semibold text-luxury-charcoal mb-4">
                 Quick Contact
               </h3>
-              <Button className="w-full mb-4">
+              <a 
+                href="https://wa.me/33611673051" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="w-full mb-4 inline-block text-center bg-luxury-charcoal text-luxury-cream px-8 py-3 font-medium tracking-wide hover:bg-luxury-midnight transition-colors duration-300"
+              >
                 WhatsApp: +33 6 11 67 30 51
-              </Button>
+              </a>
               <Button variant="outline" className="w-full">
                 Follow Our Journey
               </Button>

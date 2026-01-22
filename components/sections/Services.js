@@ -6,17 +6,17 @@ export default function Services() {
     {
       title: "Contemporary Wear",
       description: "Modern silhouettes inspired by Rwandan geometry and traditional patterns, crafted for everyday elegance.",
-      image: "/images/contemporary-wear.png"
+      image: "/images/Contemporary-Wear.png"
     },
     {
       title: "Cultural Collections",
       description: "Heritage pieces that blend traditional Rwandan aesthetics with contemporary global fashion trends.",
-      image: "/images/cultural-collections.png"
+      image: "/images/Cultural-Collections.png"
     },
     {
       title: "Custom Creations",
       description: "Personalized designs that honor your story while celebrating Rwandan craftsmanship and cultural identity.",
-      image: "/images/custom-creations.png"
+      image: "/images/Custom-Creations.png"
     }
   ];
 
